@@ -250,6 +250,7 @@ No test execution or coverage measurements were performed during the portfolio a
 ## 🎓 Academic background and related repositories
 
 - **Thesis:** [Presence Management System (2022)](https://estia.hua.gr/entities/publication/bf2f541a-8769-47b6-bfca-577a2e667701) — ESTIA institutional repository
+- **English thesis:** [Final author-approved English thesis edition (PDF)](thesis/Ioannis_Makris_Thesis_English.pdf)
 - **Author:** [Ioannis Makris](https://www.linkedin.com/in/ioannis-makris-fullstack-dev/)
 - **Institution:** Harokopio University, School of Digital Technology, Department of Informatics and Telematics
 - **Supervisor:** Anargyros Tsadimas
@@ -259,7 +260,7 @@ No test execution or coverage measurements were performed during the portfolio a
 - **Frontend:** [pms-frontend](https://github.com/john-makris/pms-frontend)
 - **Backend:** [pms-backend](https://github.com/john-makris/pms-backend)
 
-Both repository references appear on page 270 of the original Greek thesis and in the **Code Repositories** section of the English translation (PDF page 212).
+Both repository references appear on page 270 of the original Greek thesis. The English thesis edition includes author-approved English diagrams, some of which were redrawn and may differ structurally from the originals.
 
 ➡️ Explore the companion [frontend repository](https://github.com/john-makris/pms-frontend) for the client-side application.
 
